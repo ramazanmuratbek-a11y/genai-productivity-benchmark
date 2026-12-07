@@ -1,0 +1,18 @@
+{
+  "chats": 1400,
+  "operators": 20,
+  "months": 7,
+  "paired_active_difference_min": -1.3014285714285712,
+  "paired_95ci": [
+    -1.837671304015497,
+    -0.7651858388416451
+  ],
+  "operators_faster_with_ai": 18,
+  "interaction_min_per_template": 2.1265215637377,
+  "interaction_95ci": [
+    1.8857179969088422,
+    2.3673251305665577
+  ],
+  "r_squared_in_sample": 0.5002612788219025,
+  "zero_template_unadjusted_difference_min": -4.894626941685766
+}
