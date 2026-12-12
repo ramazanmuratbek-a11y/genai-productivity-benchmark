@@ -1,0 +1,19 @@
+{
+  "input_sha256": "562f0f961a7d06f604a5cbb13c36aa9a9f1fa2f6572ac1abad1502187948fc70",
+  "python": "3.12.16",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8",
+    "scikit-learn": "1.8.0",
+    "ipython": "9.19.1"
+  },
+  "customer_scores_present": 1400,
+  "fields": 22,
+  "records": 1400,
+  "extra_exact_duplicates": 0,
+  "conflicting_ids": 0,
+  "jsonl_roundtrip": "passed",
+  "rating_missing_without_ai": 700
+}
