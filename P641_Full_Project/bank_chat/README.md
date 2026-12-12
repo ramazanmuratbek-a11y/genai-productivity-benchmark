@@ -13,6 +13,8 @@ python run_analysis.py
 
 The second command executes all code cells, updates the notebook outputs, validates the CSV and writes the files under `results/`. It runs offline once the packages are available. For interactive exploration, open `RM_bank_chat_final.ipynb` from this directory in Jupyter with the same environment, choose Restart Kernel and Run All, then save. The runner and notebook share the same analysis code. Allow write access to this directory.
 
+[Data provenance and field definitions](DATA_PROVENANCE.md) explain the frozen baseline and scoring rules. Run python verify_analysis.py to regenerate the augmented CSV and check the notebook outputs against the committed results.
+
 ## Customer rating scenario
 
 The baseline is the [21-column GitHub version at 47a038addd5e](https://github.com/ramazanmuratbek-a11y/genai-productivity-benchmark/tree/47a038addd5e343f4f1656bba1101883d582c064/bank_chat). The revised CSV adds only `оценка_клиента_из_10`. All 1,400 ratings are hypothetical. The separate field `удовлетворённость_ИИ_из_10` records the simulated operator rating of the tool and is empty in manual chats.
