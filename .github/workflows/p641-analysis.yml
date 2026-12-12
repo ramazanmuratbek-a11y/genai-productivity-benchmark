@@ -1,0 +1,35 @@
+name: P641 bank-chat reproducibility
+on:
+  push:
+    paths:
+      - 'P641_Full_Project/bank_chat/**'
+      - 'P641_Full_Project/baseline/**'
+      - '.github/workflows/p641-analysis.yml'
+  pull_request:
+    paths:
+      - 'P641_Full_Project/bank_chat/**'
+      - 'P641_Full_Project/baseline/**'
+      - '.github/workflows/p641-analysis.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  reproduce:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    defaults:
+      run:
+        working-directory: P641_Full_Project/bank_chat
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: P641_Full_Project/bank_chat/requirements.txt
+      - name: Install analysis dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Reproduce the dataset and compare analysis outputs
+        run: python verify_analysis.py
