@@ -4,7 +4,7 @@
 Muratbek Ramazan and Tasbolatkyzy Zhanerke · Narxoz University, Almaty, Kazakhstan  
 Research Methods · P641 · Python 3.12
 
-[Read the paper (PDF)](P641_Full_Project/P641_Revised.pdf) · [Open the notebook](P641_Full_Project/bank_chat/RM_bank_chat_final.ipynb) · [View the data](P641_Full_Project/bank_chat/bank_chat_qc_synthetic_2026.csv) · [Browse results](P641_Full_Project/bank_chat/results/) · [Overleaf source](P641_Full_Project/P641_Overleaf.zip)
+[Read the paper (PDF)](P641_Full_Project/P641_Revised.pdf) · [Open the notebook](P641_Full_Project/bank_chat/RM_bank_chat_final.ipynb) · [View the data](P641_Full_Project/bank_chat/bank_chat_qc_synthetic_2026.csv) · [Browse results](P641_Full_Project/bank_chat/results/) · [Overleaf source](P641_Full_Project/P641_Overleaf.zip) · [Response letter](P641_Full_Project/P641_Response_Letter.pdf)
 
 How does the time difference between AI-assisted and manual replies change when support operators already have ready-made answers? We compare **1,400 simulated chats from 20 fictional operators** across ten topics and seven months. Each operator contributes five manual and five AI-assisted chats per month.
 
@@ -69,8 +69,10 @@ python run_analysis.py
 
 The runner executes all 20 code cells, saves the notebook and regenerates the results. The [run log](P641_Full_Project/bank_chat/results/run_log.json) records the input checksum, package versions and validation checks. The [22-column CSV](P641_Full_Project/bank_chat/bank_chat_qc_synthetic_2026.csv) is ready to analyze. The [21-column baseline](P641_Full_Project/baseline/bank_chat_qc_synthetic_2026.csv) is needed only to regenerate the customer ratings.
 
+To verify the committed results, run **python verify_analysis.py** in the same directory. It regenerates the augmented CSV in a temporary directory and checks the analysis outputs. See the [data provenance and field guide](P641_Full_Project/bank_chat/DATA_PROVENANCE.md) and the [P641 workflow](.github/workflows/p641-analysis.yml).
+
 ## Project history and license
 
-The [review responses](P641_Full_Project/P641_Reviews.pdf) explain the change from a proposed writing experiment to a synthetic bank-chat benchmark. The [earlier project guide](https://github.com/ramazanmuratbek-a11y/genai-productivity-benchmark/blob/43b86d6075dac9de181da17863673ae8daec0439/README.md) preserves the writing protocol, software timing exercises and original reproduction instructions. The root-level Python 3.11 workflow covers those earlier exercises. Use the commands above to reproduce P641.
+The [final response letter](P641_Full_Project/P641_Response_Letter.pdf) explains the change from a proposed writing experiment to a synthetic bank-chat benchmark. The [earlier project guide](https://github.com/ramazanmuratbek-a11y/genai-productivity-benchmark/blob/43b86d6075dac9de181da17863673ae8daec0439/README.md) preserves the writing protocol, software timing exercises and original reproduction instructions. The root-level Python 3.11 workflow covers those earlier exercises. Use the commands above to reproduce P641.
 
 [MIT License](LICENSE)
