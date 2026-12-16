@@ -1,6 +1,6 @@
 # Жанерке · финальный проект P641 в Overleaf
 
-Готовая статья называется **AI Assistance and Templates in Bank Support Chats: A Synthetic Benchmark of Working Time and Reply Quality**. В статье четыре страницы в двух колонках. Команда компиляции проверена с классом IEEEtran v1.8b.
+Готовая статья называется **The Impact of Generative AI Tools on Employee Productivity and Work Quality in Knowledge-Based Office Tasks: A Synthetic Benchmark of Working Time and Reply Quality**. В статье четыре страницы в двух колонках. Команда компиляции проверена с классом IEEEtran v1.8b.
 
 1. В Overleaf создай проект через **New Project → Upload Project** и выбери [P641_Overleaf.zip](P641_Overleaf.zip). Для общего существующего проекта сохрани копию, затем замени main.tex и три PNG файлами из ZIP. Все четыре файла лежат в корне Overleaf-архива.
 2. Выбери главный файл main.tex и компилятор **pdfLaTeX**, затем перекомпилируй. Сравни четыре страницы со [сверочным PDF](P641_Revised.pdf).
