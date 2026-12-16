@@ -1,4 +1,4 @@
-# AI Assistance and Templates in Bank Support Chats
+# The Impact of Generative AI Tools on Employee Productivity and Work Quality in Knowledge-Based Office Tasks
 
 **A Synthetic Benchmark of Working Time and Reply Quality**  
 Muratbek Ramazan and Tasbolatkyzy Zhanerke · Narxoz University, Almaty, Kazakhstan  
