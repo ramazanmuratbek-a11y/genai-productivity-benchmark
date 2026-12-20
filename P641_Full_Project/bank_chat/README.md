@@ -11,7 +11,11 @@ python -m pip install -r requirements.txt
 python run_analysis.py
 ```
 
-The second command executes all code cells, updates the notebook outputs, validates the CSV and writes the files under `results/`. It runs offline once the packages are available. For interactive exploration, open `RM_bank_chat_final.ipynb` from this directory in Jupyter with the same environment, choose Restart Kernel and Run All, then save. The runner and notebook share the same analysis code. Allow write access to this directory.
+The second command executes all code cells, updates the notebook outputs, validates the CSV and writes the files under `results/`. It runs offline once the packages are available.
+
+For Jupyter, download the [notebook](RM_bank_chat_final.ipynb) and the [22-column analysis CSV](bank_chat_qc_synthetic_2026.csv) into the same folder, keeping the CSV filename. Open the notebook from that folder and choose **Restart Kernel and Run All Cells**. Section 12 can also be rerun after the data preparation cells have created `df`.
+
+The [21-column baseline CSV](../baseline/bank_chat_qc_synthetic_2026.csv) has the same filename and is used to regenerate customer scores. If you open it with the notebook, the first data-loading cell reports the file path and the missing `оценка_клиента_из_10` column.
 
 [Data provenance and field definitions](DATA_PROVENANCE.md) explain the frozen baseline and scoring rules. Run python verify_analysis.py to regenerate the augmented CSV and check the notebook outputs against the committed results.
 
